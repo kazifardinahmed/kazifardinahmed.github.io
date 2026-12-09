@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kazifardinahmed.github.io/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://kazifardinahmed.github.io/img/portrait.webp</image:loc><image:title>Kazi Fardin Ahmed</image:title></image:image>
+    <image:image><image:loc>https://kazifardinahmed.github.io/img/hero.webp</image:loc><image:title>Kazi Fardin Ahmed</image:title></image:image>
+    <image:image><image:loc>https://kazifardinahmed.github.io/img/og.jpg</image:loc><image:title>Kazi Fardin Ahmed, Finance, Valuation, Equity Research</image:title></image:image>
+    <image:image><image:loc>https://kazifardinahmed.github.io/img/w-technocrats.webp</image:loc><image:title>Kazi Fardin Ahmed, Champion at TechnoCrats 2.0</image:title></image:image>
+    <image:image><image:loc>https://kazifardinahmed.github.io/img/w-bizverse.webp</image:loc><image:title>Kazi Fardin Ahmed, Champion at Bizverse</image:title></image:image>
+    <image:image><image:loc>https://kazifardinahmed.github.io/img/w-adventhr.webp</image:loc><image:title>Kazi Fardin Ahmed, Champion at AdventHR 4.0</image:title></image:image>
+  </url>
+</urlset>
