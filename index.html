@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kazi Fardin Ahmed</title>
+<meta name="claude:search" content="A minimal, quietly elegant personal portfolio for a finance graduate in Dhaka, in warm stone, charcoal and clay set in the Poppins typeface. Scrolling drives the page: the name drifts apart, the about text lights up word by word, projects slide sideways in a pinned gallery, and a timeline line draws itself. Covers experience, education, projects, awards, a searchable certification list, skills, music and contact. Also called a personal website, CV site or resume page.">
+<meta name="description" content="Kazi Fardin Ahmed, FMVA® — Finance graduate of the University of Dhaka, President of the DU Finance Club, financial modeller and equity research analyst.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1b19'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23f3f0ea'%3EF%3C/text%3E%3Ccircle cx='47' cy='42' r='4' fill='%23c99a7c'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#f3f0ea">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kazi Fardin Ahmed, FMVA®">
+<meta property="og:description" content="Finance graduate, University of Dhaka · President, DU Finance Club · Financial modelling, valuation and equity research.">
+<meta name="author" content="Kazi Fardin Ahmed">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet luxury — say less, mean more; space does the work
+   IDEA: an editorial magazine profile that you turn with the scroll wheel
+   PICTURE: the name itself, set huge, drifting apart as you scroll; motion is the ornament
+   COLOUR and TYPE: warm stone, charcoal, one clay accent; Poppins throughout, weight contrast for emphasis
+   LAYOUT: wide margins, hairlines only, a pinned sideways project gallery; single column on phones */
+:root{color-scheme:light;--bg:#f3f0ea;--bg2:#ebe6dd;--ink:#1c1b19;--mute:#6f6962;--line:#d9d3c8;--clay:#9a6b4f;--navbg:rgba(243,240,234,.94)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#141412;--bg2:#1b1a17;--ink:#ece8e1;--mute:#9a948b;--line:#2f2c27;--clay:#c99a7c;--navbg:rgba(20,20,18,.94)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141412;--bg2:#1b1a17;--ink:#ece8e1;--mute:#9a948b;--line:#2f2c27;--clay:#c99a7c;--navbg:rgba(20,20,18,.94)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 Poppins,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;font-weight:500;line-height:1.12;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.8vw,60px)}
+h1 i,h2 i{font-weight:300;color:var(--clay)}
+h3{font-size:22px}
+a{color:inherit}
+b,strong{font-weight:500}
+.band{padding:clamp(80px,12vw,160px) max(6vw,22px);position:relative}
+.wrap{max-width:1200px;margin:0 auto}
+.label{font-size:13px;letter-spacing:.04em;color:var(--mute);margin:0 0 18px;display:block}
+.mask{display:block;overflow:hidden;padding-bottom:.08em}
+.mask>span{display:block;transform:translateY(105%);transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.in .mask>span,.mask.in>span{transform:none}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1.2s cubic-bezier(.16,1,.3,1),transform 1.2s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+.no-js .rv{opacity:1;transform:none}.no-js .mask>span{transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}.mask>span{transform:none}}
+</style>
+</head>
+<body class="no-js">
+
+<style>
+#prog{position:fixed;top:0;left:0;height:1px;width:100%;transform-origin:left;transform:scaleX(0);background:var(--ink);z-index:30}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;padding:20px max(6vw,22px);transition:transform .6s cubic-bezier(.16,1,.3,1),background .5s,padding .5s}
+nav.solid{background:var(--navbg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-block:12px}
+nav.hide{transform:translateY(-100%)}
+nav .wrap{display:flex;align-items:center;gap:20px}
+.logo{font:600 18px Poppins,sans-serif;letter-spacing:-.02em;text-decoration:none}
+.logo i{color:var(--clay);font-weight:300}
+.links{display:flex;gap:26px;margin-left:auto}
+.links a{text-decoration:none;font-size:14px;color:var(--mute);transition:color .4s;padding:8px 0;position:relative}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.links a:hover,.links a.on,.links a:focus-visible{color:var(--ink);outline:none}
+.links a:hover::after,.links a.on::after{transform:scaleX(1);transform-origin:left}
+#menu{display:none;margin-left:auto;background:none;border:0;font:400 15px Poppins,sans-serif;color:var(--ink);padding:12px 0;cursor:pointer}
+@media(max-width:1000px){
+  #menu{display:block}
+  nav.solid{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}
+  .links{position:fixed;inset:0;flex-direction:column;justify-content:center;gap:4px;padding:0 max(6vw,22px);background:var(--bg);opacity:0;pointer-events:none;transition:opacity .5s;z-index:-1}
+  .links.open{opacity:1;pointer-events:auto}
+  .links a{font:500 clamp(30px,8vw,48px)/1.35 Poppins,sans-serif;letter-spacing:-.03em;color:var(--ink)}
+  .links a::after{display:none}
+}
+</style>
+<div id="prog"></div>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top">Fardin <i>Ahmed</i></a>
+  <button id="menu" type="button" aria-expanded="false">Menu</button>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#education">Education</a><a href="#wins">Awards</a><a href="#credentials">Certifications</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:120px;padding-bottom:clamp(36px,6vw,64px);overflow:hidden}
+.hero .wrap{width:100%}
+.intro{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-end;margin-bottom:clamp(30px,5vw,60px)}
+.intro p{max-width:34ch;margin:0;font-size:18px;color:var(--mute)}
+.intro p b{color:var(--ink)}
+.badge{width:118px;height:118px;flex:none;position:relative}
+.badge svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.badge span{position:absolute;inset:0;display:grid;place-items:center;font:italic 30px Poppins,sans-serif;color:var(--clay)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.name{font-size:clamp(46px,11.5vw,180px);line-height:.98;letter-spacing:-.05em;font-weight:600;white-space:nowrap}
+.name .l{display:block;will-change:transform}
+.name .l2{text-align:right;font-style:italic;font-weight:300;color:var(--clay)}
+.name .w{display:inline-block;transform:translateY(110%);transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
+.loaded .name .w{transform:none}
+.name .l2 .mask{padding-right:.12em}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 30px;margin-top:clamp(30px,5vw,56px);padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.meta a{text-decoration:none;color:var(--ink)}
+@media(max-width:600px){.badge{width:92px;height:92px}.intro{flex-direction:column-reverse;align-items:flex-start}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+  <div class="intro">
+    <p>Finance graduate from the University of Dhaka and President of the Finance Club. <b>I build financial models, value businesses and lead teams.</b></p>
+  </div>
+  <h1 class="name" aria-label="Kazi Fardin Ahmed"><span class="l l1" aria-hidden="true"><span class="mask" style="display:inline-block"><span class="w">Kazi Fardin</span></span></span><span class="l l2" aria-hidden="true"><span class="mask" style="display:inline-block"><span class="w" style="transition-delay:.12s">Ahmed</span></span></span></h1>
+  <div class="meta"><span>FMVA® · FPAP™</span><span>Financial modelling · Valuation · Equity research</span><a href="#about">Scroll ↓</a></div>
+</div></header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(30px,6vw,100px)}
+.words{font:400 clamp(22px,2.7vw,36px)/1.4 Poppins,sans-serif;margin:0 0 44px;letter-spacing:-.02em}
+.words .wd{opacity:.15;transition:opacity .25s}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 50px;color:var(--mute)}
+.cols p{margin:0}
+.facts{list-style:none;padding:0;margin:0;font-size:15px}
+.facts li{padding:14px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:18px}
+.facts li:last-child{border-bottom:1px solid var(--line)}
+.facts span:first-child{color:var(--mute)}
+.facts span:last-child{text-align:right}
+@media(max-width:860px){.about{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <span class="label">About</span>
+    <ul class="facts rv">
+      <li><span>Based in</span><span>Dhaka, Bangladesh</span></li>
+      <li><span>Degree</span><span>BBA Finance, University of Dhaka</span></li>
+      <li><span>Now</span><span>Intern, Junction Bangladesh</span></li>
+      <li><span>Certified</span><span>FMVA® · FPAP™</span></li>
+      <li><span>Languages</span><span>Bangla, English</span></li>
+    </ul>
+  </div>
+  <div>
+    <p class="words" id="words">I enjoy turning financial data into decisions people can act on: building the model, finding the story in the numbers, and bringing the right people together to get it done.</p>
+    <div class="cols rv">
+      <p>I'm a Finance graduate from the University of Dhaka (BBA, Class of '26) with hands-on experience in asset management, equity research, financial modelling and business problem-solving. My interests are corporate finance, FP&amp;A, valuation and investment research.</p>
+      <p>I've grown with the Finance Club from Executive of Promotions to President, managed talent acquisition at Requin Analytics, and won three business competition championships. Outside finance, I produce music, beatbox, play guitar and sing.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.nums{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0 max(6vw,22px)}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.num{padding:clamp(28px,4vw,48px) 0 clamp(28px,4vw,48px) clamp(16px,2vw,30px);border-left:1px solid var(--line)}
+.num:first-child{border-left:0;padding-left:0}
+.num strong{display:block;font:500 clamp(40px,5vw,68px)/1.05 Poppins,sans-serif;letter-spacing:-.04em;white-space:nowrap}
+.num span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.nums .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.num:nth-child(3){border-left:0;padding-left:0}.num:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="nums" aria-label="Highlights"><div class="wrap">
+  <div class="num rv"><strong><b class="count" data-to="25">25</b>+</strong><span>Business competitions</span></div>
+  <div class="num rv"><strong><b class="count" data-to="3">3</b></strong><span>Championships</span></div>
+  <div class="num rv"><strong><b class="count" data-to="100">100</b>+</strong><span>Club members led</span></div>
+  <div class="num rv"><strong><b class="count" data-to="70">70</b></strong><span>CFI credentials</span></div>
+</div></section>
+
+<style>
+.exp{display:grid;grid-template-columns:1fr;gap:clamp(40px,5vw,64px)}
+.exp .tl{max-width:900px}
+.stick{position:static}
+.stick p{color:var(--mute);margin:20px 0 0;max-width:30ch}
+.tl{list-style:none;margin:0;padding:0 0 0 34px;position:relative}
+.tl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--line)}
+.tl .fill{position:absolute;left:0;top:0;width:1px;height:100%;background:var(--ink);transform-origin:top;transform:scaleY(0)}
+.tl>li{position:relative;padding:0 0 64px}
+.tl>li:last-child{padding-bottom:0}
+.tl>li::before{content:"";position:absolute;left:-38px;top:12px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--ink)}
+.when{font-size:14px;color:var(--mute)}
+.tl h3{font-size:clamp(22px,2.2vw,28px);margin:6px 0 2px}
+.org{color:var(--clay)}
+.tl ul{margin:18px 0 0;padding:0;list-style:none}
+.tl ul li{padding:10px 0;border-top:1px solid var(--line);color:var(--mute)}
+.steps{display:flex;flex-wrap:wrap;gap:8px 0;margin-top:20px;font-size:14px}
+.steps span{color:var(--mute)}
+.steps span:not(:last-child)::after{content:"→";margin:0 12px;color:var(--line)}
+.steps span:last-child{color:var(--ink)}
+@media(max-width:860px){.exp{grid-template-columns:1fr}.stick{position:static}}
+</style>
+<section class="band" id="experience" style="background:var(--bg2)"><div class="wrap exp">
+  <div class="stick">
+    <span class="label">Experience</span>
+    <h2><span class="mask"><span>Where I've <i>done the work</i></span></span></h2>
+    <p class="rv">Asset management, student leadership, talent and startups.</p>
+  </div>
+  <ol class="tl" id="tl"><span class="fill" id="fill"></span>
+    <li class="rv"><div class="when">Dec 2026 – Present · Dhaka</div><h3>Intern</h3><div class="org">Junction Bangladesh</div><ul><li>Supporting a startup incubation program by sourcing and onboarding mentors for its masterclass series.</li></ul></li>
+    <li class="rv"><div class="when">Jan 2024 – Present · Part-time</div><h3>President</h3><div class="org">Finance Club, Department of Finance, University of Dhaka</div>
+      <ul><li>Lead a 100+ member student organisation, overseeing team coordination, organisational initiatives and stakeholder engagement.</li><li>Initiated and organised The Frontier Challenge '26, an intra-club case competition with 30+ participants, and organised NEWBIESTA 6.0.</li><li>Coordinate cross-functional teams to deliver departmental initiatives that build student engagement and professional skills.</li></ul>
+      <div class="steps"><span>Executive of Promotions, 2024</span><span>Senior Executive, 2025</span><span>Deputy Coordinator of Business, 2025–26</span><span>President, 2026</span></div></li>
+    <li class="rv"><div class="when">Nov 2025 – Mar 2026 · Gulshan, Dhaka</div><h3>Intern</h3><div class="org">CWT Asset Management Company</div><ul><li>Analysed 100+ open-end mutual funds to assess investment strategies and industry trends, and benchmarked competitors.</li><li>Developed three business proposals and investor pitch decks, including a new product offering for a large multinational company in Bangladesh.</li></ul></li>
+    <li class="rv"><div class="when">Feb 2024 – Oct 2025</div><h3>Talent Acquisition Manager</h3><div class="org">Requin Analytics</div><ul><li>Managed talent acquisition for the company, sourcing and screening candidates and coordinating hiring.</li></ul></li>
+  </ol>
+</div></section>
+
+<style>
+.hs{position:relative}
+.hs-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:90px 0 40px}
+.hs-head{padding:0 max(6vw,22px);display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:clamp(26px,4vw,50px);max-width:calc(1200px + 12vw);width:100%;margin-inline:auto}
+.hs-count{font:300 18px Poppins,sans-serif;color:var(--mute);white-space:nowrap}
+.hs-track{display:flex;gap:clamp(16px,2vw,28px);padding:0 max(6vw,22px);will-change:transform}
+.pj{flex:none;width:clamp(300px,34vw,460px);min-height:clamp(380px,56vh,520px);border:1px solid var(--line);padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;background:var(--bg);transition:background .6s,color .6s,border-color .6s}
+.pj:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pj:hover p,.pj:hover .k,.pj:hover .tags{color:inherit;opacity:.72}
+.pj .n{font:300 48px/1 Poppins,sans-serif;letter-spacing:-.04em;color:var(--clay);margin-bottom:auto}
+.pj .k{font-size:13px;color:var(--mute);margin-top:30px;transition:color .6s}
+.pj h3{font-size:clamp(21px,1.9vw,26px);margin:8px 0 12px}
+.pj p{margin:0;color:var(--mute);font-size:15.5px;transition:color .6s}
+.pj .tags{margin-top:20px;padding-top:14px;border-top:1px solid currentColor;font-size:13px;color:var(--mute);opacity:.85}
+.pj.wide{width:clamp(320px,52vw,720px)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0 4px}
+.figs strong{display:block;font:500 clamp(24px,2.4vw,32px)/1.1 Poppins,sans-serif;letter-spacing:-.03em}
+.figs span{font-size:13px;color:inherit;opacity:.65}
+.hs.static .hs-sticky{position:static;height:auto;padding:clamp(80px,12vw,160px) 0}
+.hs.static .hs-track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin}
+.hs.static .pj{scroll-snap-align:start;min-height:0}
+@media(max-width:600px){.pj,.pj.wide{width:84vw}}
+</style>
+<section class="hs" id="work"><div class="hs-sticky">
+  <div class="hs-head"><div><span class="label">Selected projects</span><h2><span class="mask"><span>Work that <i>holds up</i></span></span></h2></div><div class="hs-count" id="hs-count">01 / 06</div></div>
+  <div class="hs-track" id="track">
+    <article class="pj wide"><div class="n">01</div><div class="k">Deal structuring</div><h3>BDT 5 crore private placement for a Bangladeshi FMCG group</h3><p>Structured a growth-capital raise across two consumer brands: a 50+ page term sheet with 35+ protective provisions, founder vesting and exit mechanics, a cap table and SKU-level unit economics.</p><div class="figs"><div><strong>৳283.3M</strong><span>Pre-money valuation</span></div><div><strong>15%</strong><span>Equity offered</span></div><div><strong>3</strong><span>Milestone tranches</span></div><div><strong>M7–8</strong><span>Modelled break-even</span></div></div><div class="tags">Term sheet · Cap table · Unit economics</div></article>
+    <article class="pj"><div class="n">02</div><div class="k">Equity research</div><h3>Marico Bangladesh</h3><p>Three-statement projections, industry and financial analysis, DCF, DDM and relative valuation, ending in an investment recommendation.</p><div class="tags">3-statement model · DCF / DDM · Comparables</div></article>
+    <article class="pj"><div class="n">03</div><div class="k">Equity research</div><h3>BSC Bangladesh</h3><p>Financial model, revenue forecasts, financial statement and valuation analysis, and an investment recommendation.</p><div class="tags">Forecasting · Valuation · Recommendation</div></article>
+    <article class="pj"><div class="n">04</div><div class="k">Startup model · Bizverse champions</div><h3>Bizlibox</h3><p>Financial projections for an electric auto-rickshaw battery-swap startup: unit economics, returns, break-even, pre- and post-money valuation and fundraising.</p><div class="tags">Unit economics · Fundraising · Break-even</div></article>
+    <article class="pj"><div class="n">05</div><div class="k">M&amp;A case analysis</div><h3>Mindtree hostile takeover</h3><p>Model and report on the Ivey case of L&amp;T's hostile bid for Mindtree, covering valuation, defence options and shareholder outcomes.</p><div class="tags">M&amp;A · Valuation</div></article>
+    <article class="pj"><div class="n">06</div><div class="k">Model audit</div><h3>HUL / GSKCH acquisition model</h3><p>Forensic audit and correction of an acquisition model for an HBS-style case study, tracing and fixing errors line by line.</p><div class="tags">Model review · M&amp;A</div></article>
+  </div>
+</div></section>
+
+<style>
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,2fr) minmax(0,1fr);gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line);position:relative;transition:padding .6s cubic-bezier(.16,1,.3,1)}
+.row::before{content:"";position:absolute;inset:0;background:var(--bg2);transform:scaleY(0);transform-origin:bottom;transition:transform .6s cubic-bezier(.16,1,.3,1);z-index:-1}
+.row:hover{padding-inline:18px}.row:hover::before{transform:scaleY(1)}
+.row h3{font-size:clamp(20px,2vw,25px)}
+.row .s{color:var(--mute);font-size:15px}
+.row .r{text-align:right;font-size:15px}
+.row .r em{display:block;font-style:normal;color:var(--mute);font-size:14px}
+.row .gold{color:var(--clay)}
+@media(max-width:760px){.row{grid-template-columns:1fr;gap:4px}.row .r{text-align:left}}
+</style>
+<section class="band" id="education"><div class="wrap">
+  <span class="label">Education</span>
+  <h2 style="margin-bottom:50px"><span class="mask"><span>Foundations</span></span></h2>
+  <ol class="rows">
+    <li class="row rv"><h3>University of Dhaka</h3><div class="s">BBA, Major in Finance · Faculty of Business Studies<br>Sep 2022 – Oct 2026</div><div class="r">CGPA 3.44<em>through 7th semester</em></div></li>
+    <li class="row rv"><h3>Rajuk Uttara Model College</h3><div class="s">Higher Secondary Certificate, Business Studies<br>2019 – 2021</div><div class="r">GPA 5.00<em>12th in Dhaka Board</em></div></li>
+    <li class="row rv"><h3>Rajuk Uttara Model College</h3><div class="s">Secondary School Certificate, Business Studies<br>2017 – 2019</div><div class="r">GPA 5.00<em>"Best of the Best"</em></div></li>
+  </ol>
+</div></section>
+
+<section class="band" id="wins" style="background:var(--bg2);padding-top:clamp(80px,10vw,130px)"><div class="wrap">
+  <span class="label">Competitions &amp; awards</span>
+  <h2 style="margin-bottom:18px"><span class="mask"><span>Three titles,</span></span><span class="mask"><span><i>seven podiums</i></span></span></h2>
+  <p class="rv" style="color:var(--mute);max-width:52ch;margin:0 0 50px">From 25+ business competitions at Dhaka's leading university business and finance clubs.</p>
+  <ol class="rows" id="wins-list"></ol>
+</div></section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));border-top:1px solid var(--ink);margin-bottom:70px}
+.cert{padding:28px 24px 28px 0;border-bottom:1px solid var(--line)}
+.cert h3{font-size:18px;margin-bottom:8px;line-height:1.35}
+.cert span{font-size:14px;color:var(--mute)}
+.cert.top h3::after{content:" ●";color:var(--clay);font-size:12px;vertical-align:middle}
+.wtop{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:20px}
+.wtop h3{font-size:clamp(22px,2.2vw,28px)}
+#cq{font:300 16px Poppins,sans-serif;padding:10px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);width:min(100%,260px);border-radius:0}
+#cq:focus-visible{outline:none;border-bottom-color:var(--clay)}
+.filters{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:12px}
+.fbtn{font:400 14px Poppins,sans-serif;padding:10px 0;min-height:42px;border:0;background:none;color:var(--mute);cursor:pointer;position:relative}
+.fbtn.on{color:var(--ink)}
+.fbtn.on::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:var(--ink)}
+.fbtn:focus-visible{outline:1px solid var(--clay);outline-offset:3px}
+.clistc{list-style:none;margin:0;padding:0 8px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 40px;max-height:420px;overflow-y:auto;border-top:1px solid var(--line)}
+.clistc li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.clistc li span:last-child{color:var(--mute);white-space:nowrap;font-size:13.5px}
+.wcount{font-size:13.5px;color:var(--mute);margin-top:14px}
+</style>
+<section class="band" id="credentials"><div class="wrap">
+  <span class="label">Certifications</span>
+  <h2 style="margin-bottom:50px"><span class="mask"><span>Always <i>learning</i></span></span></h2>
+  <div class="certs">
+    <div class="cert top rv"><h3>Financial Modeling &amp; Valuation Analyst (FMVA)®</h3><span>Corporate Finance Institute · Dec 2025</span></div>
+    <div class="cert top rv"><h3>Financial Planning &amp; Analysis Professional (FPAP)™</h3><span>Corporate Finance Institute · Jan 2026</span></div>
+    <div class="cert rv"><h3>Investment Banking &amp; Private Equity Modeling</h3><span>CFI Specialization · Jan 2026</span></div>
+    <div class="cert rv"><h3>FP&amp;A Excel Modeling</h3><span>CFI Specialization · Jan 2026</span></div>
+    <div class="cert rv"><h3>FP&amp;A Analyst</h3><span>Corporate Finance Institute · Jan 2026</span></div>
+    <div class="cert rv"><h3>Data Analysis in Excel</h3><span>Corporate Finance Institute · Jan 2026</span></div>
+    <div class="cert rv"><h3>Career Track: Financial Analyst</h3><span>365 Financial Analyst · Nov 2023</span></div>
+  </div>
+  <div class="rv">
+    <div class="wtop"><h3>All 70 CFI credentials</h3><input id="cq" type="search" placeholder="Search courses" aria-label="Search courses"></div>
+    <div class="filters" id="filters"></div>
+    <ul class="clistc" id="clist"></ul>
+    <div class="wcount" id="wcount"></div>
+  </div>
+</div></section>
+
+<style>
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(22px,3vw,34px) 0;white-space:nowrap}
+.mq{display:inline-flex;will-change:transform;font:500 clamp(30px,4.6vw,64px)/1.1 Poppins,sans-serif;letter-spacing:-.04em}
+.mq span{padding-right:.5em}
+.mq span:nth-child(even){font-style:italic;font-weight:300;color:var(--clay)}
+.mq span::after{content:"·";padding-left:.5em;color:var(--line);font-style:normal}
+.skg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 40px;margin-top:clamp(50px,7vw,90px)}
+.skg h3{font-size:18px;margin-bottom:12px}
+.skg ul{list-style:none;padding:0;margin:0;color:var(--mute);font-size:15.5px}
+.skg li{padding:6px 0}
+@media(max-width:900px){.skg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.skg{grid-template-columns:1fr}}
+</style>
+<section id="skills" style="padding:clamp(80px,12vw,150px) 0">
+  <div class="wrap" style="padding:0 max(6vw,22px)"><span class="label">Skills</span></div>
+  <div class="marquee" aria-hidden="true"><div class="mq" id="mq"></div></div>
+  <div class="wrap" style="padding:0 max(6vw,22px)">
+    <div class="skg">
+      <div class="rv"><h3>Analytical</h3><ul><li>Financial analysis</li><li>Financial modelling</li><li>Valuation</li><li>Equity research</li><li>Market research</li><li>Business feasibility analysis</li><li>Data analysis</li></ul></div>
+      <div class="rv"><h3>Technical</h3><ul><li>Advanced Excel</li><li>Power Query &amp; Power Pivot</li><li>PowerPoint</li><li>Financial forecasting</li><li>Financial statement analysis</li><li>Dashboard building</li><li>Google Workspace</li></ul></div>
+      <div class="rv"><h3>Leadership</h3><ul><li>Team leadership</li><li>Project management</li><li>Stakeholder management</li><li>Strategic planning</li><li>Cross-functional collaboration</li><li>Talent acquisition</li></ul></div>
+      <div class="rv"><h3>Professional</h3><ul><li>Communication</li><li>Presentation</li><li>Data storytelling</li><li>Teamwork</li><li>Adaptability</li><li>Decision-making</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.music{background:var(--ink);color:var(--bg)}
+.music .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:end}
+.music .label{color:inherit;opacity:.6}
+.music h2 i{color:var(--clay)}
+.music p{color:inherit;opacity:.75;margin:0 0 26px}
+.music a{display:inline-block;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.wv{display:flex;align-items:center;gap:3px;height:120px;margin-top:clamp(40px,6vw,70px)}
+.wv span{flex:1;background:currentColor;opacity:.5;height:var(--h);transform:scaleY(.15);transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.music.in .wv span{transform:none}
+@media(max-width:860px){.music .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band music" id="music"><div class="wrap">
+  <div><span class="label">After hours</span><h2><span class="mask"><span>Drop<i>O8</i></span></span></h2></div>
+  <div class="rv"><p>Music is where I recharge. I produce in FL Studio and share tracks on my YouTube channel, DropO8. I also beatbox, play guitar and sing. Music trains the same things finance does: structure, timing and attention to detail.</p><a href="https://www.youtube.com/@drop_O8">Listen on YouTube · @drop_O8 →</a></div>
+</div><div class="wrap"><div class="wv" id="wv" aria-hidden="true"></div></div></section>
+
+<style>
+.contact{text-align:left}
+.big-mail{display:block;font:500 clamp(19px,5vw,72px)/1.15 Poppins,sans-serif;text-decoration:none;letter-spacing:-.04em;overflow-wrap:anywhere;margin:20px 0 10px;background:linear-gradient(var(--clay),var(--clay)) left bottom/0 1px no-repeat;transition:background-size .8s cubic-bezier(.16,1,.3,1),color .5s}
+.big-mail:hover,.big-mail:focus-visible{background-size:100% 1px;color:var(--clay);outline:none}
+.copy{font:400 14px Poppins,sans-serif;background:none;border:0;border-bottom:1px solid var(--mute);color:var(--mute);padding:8px 0;cursor:pointer;min-height:40px}
+.socials{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);margin-top:clamp(50px,7vw,90px)}
+.socials a{padding:24px 18px 24px 0;text-decoration:none;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:10px;transition:color .4s}
+.socials a span{font:500 19px Poppins,sans-serif}
+.socials a small{font-size:13px;color:var(--mute);display:block}
+.socials a i{font-style:normal;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.socials a:hover{color:var(--clay)}.socials a:hover i{transform:translate(4px,-4px)}
+@media(max-width:1000px){.socials{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.socials{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.socials{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <span class="label">Contact</span>
+  <h2><span class="mask"><span>Let's talk.</span></span></h2>
+  <a class="big-mail rv" href="mailto:fardinahmed.kazi@gmail.com">fardinahmed.kazi@gmail.com</a>
+  <button class="copy rv" id="copy-mail" type="button">Copy email</button>
+  <div class="socials">
+    <a class="rv" href="https://www.linkedin.com/in/kazi-fardin-ahmed/"><div><span>LinkedIn</span><small>kazi-fardin-ahmed</small></div><i>↗</i></a>
+    <a class="rv" href="https://www.facebook.com/k.fardinahmed/"><div><span>Facebook</span><small>k.fardinahmed</small></div><i>↗</i></a>
+    <a class="rv" href="https://www.instagram.com/k.fardinahmed_/"><div><span>Instagram</span><small>@k.fardinahmed_</small></div><i>↗</i></a>
+    <a class="rv" href="https://www.instagram.com/_xoxogram_/"><div><span>Instagram</span><small>@_xoxogram_</small></div><i>↗</i></a>
+    <a class="rv" href="https://www.youtube.com/@drop_O8"><div><span>YouTube</span><small>@drop_O8</small></div><i>↗</i></a>
+  </div>
+</div></section>
+
+<style>
+footer{padding:28px max(6vw,22px);border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{text-decoration:none;color:var(--ink)}
+</style>
+<footer><div class="wrap"><span>© 2026 Kazi Fardin Ahmed · Dhaka</span><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+(()=>{
+  document.body.classList.remove('no-js');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(()=>document.body.classList.add('loaded'));
+
+  // Awards
+  const wins=[['Champion','AdventHR 4.0','BUP Human Resource & Leadership Club','Team One One Seven','Jul 2025'],['Champion','Bizverse','IMechE AUST Student Chapter','Team Pizza Parade','Aug 2026'],['Champion','TechnoCrats 2.0','IUBAT Innovation & Entrepreneurship Center','Team 5O5','Dec 2024'],['1st Runner-Up','Capitalizer 2026','BUP Finance Society','Team 5O5','May 2026'],['1st Runner-Up','Finvestor','Finance Club, Dept. of Finance, University of Dhaka','Team FE!N','Aug 2025'],['2nd Runner-Up','Blueprints 6.0','NSU Finance Club','Team 5O5','Aug 2026'],['2nd Runner-Up',"Rookie's Inception 3.0",'Supply Chain Alliance','Team Wizkids','Feb 2024']];
+  document.getElementById('wins-list').innerHTML=wins.map(([p,t,o,team,d])=>`<li class="row rv"><h3>${t}</h3><div class="s">${o} · ${team}</div><div class="r${p==='Champion'?' gold':''}">${p}<em>${d}</em></div></li>`).join('');
+
+  // CFI credentials
+  const creds=`Mergers & Acquisitions Financial Modeling|Jan 2026;Portfolio Management Fundamentals|Jan 2026;Portfolio Management for Retail Clients|Jan 2026;M&A Accounting and Purchase Price Allocation|Jan 2026;Investment Banking & Private Equity Modeling Specialization|Jan 2026;Leveraged Buyout (LBO) Modeling|Jan 2026;Normalizing Income Statements|Jan 2026;Origination Fundamentals - Debt Capital Markets Perspective|Jan 2026;Accounting for Diluted Shares and Earnings per Share|Jan 2026;Introduction to Mergers & Acquisitions|Jan 2026;Introduction to Leveraged Buyouts (LBOs)|Jan 2026;Financial Planning & Analysis Professional (FPAP) Certification|Jan 2026;Crafting the Narrative - Data Storytelling|Jan 2026;Workflow Best Practice for Analysts|Jan 2026;FP&A Analyst|Jan 2026;Making Effective Business Decisions|Jan 2026;Data Visualization & Dashboards - The Basics|Jan 2026;FP&A Variance Pt.3 - Protection & Presentation|Jan 2026;Forecasting Techniques|Jan 2026;FP&A Excel Modeling Specialization|Jan 2026;FP&A Variance Pt.2 - Roll Forward & Analysis|Jan 2026;FP&A Variance Pt.1 - Build & Configuration|Jan 2026;FP&A Modeling Pt.8 - 3-Statements|Jan 2026;FP&A Professional Dashboard Visualizations & Analysis|Jan 2026;Communication and Presentation Skills for Finance Professionals|Jan 2026;FP&A Modeling Pt.5 - Debt and Capex Analysis|Jan 2026;FP&A Modeling Pt.6 - Financial Statement Aggregation|Jan 2026;FP&A Modeling Pt.3 - Headcount Analysis|Jan 2026;FP&A Modeling Pt.4 - Contractor Analysis|Jan 2026;FP&A Modeling Pt.2 - Formatting & Revenue|Jan 2026;Managing Your Stakeholders|Jan 2026;FP&A Modeling Pt.1 - Design|Jan 2026;Budgeting Processes|Jan 2026;Statistics Fundamentals|Jan 2026;Power Pivot Fundamentals|Jan 2026;Data Analysis in Excel|Jan 2026;FP&A Tool Selection|Dec 2025;Power Query Fundamentals|Dec 2025;Power Query Fundamentals Case Study|Dec 2025;Economic Analysis for FP&A|Dec 2025;Introduction to Business Intelligence|Dec 2025;Fundamentals of Data Analysis in Excel - Case Study|Dec 2025;FP&A for New Analysts|Dec 2025;Fundamentals of Data Analysis in Excel|Dec 2025;The Role of the FP&A Professional|Dec 2025;Financial Modeling & Valuation Analyst (FMVA)|Dec 2025;Startup / e-Commerce Financial Model & Valuation|Dec 2025;Advanced Excel Formulas & Functions|Dec 2025;Comparable Valuation Analysis|Dec 2025;PowerPoint & Pitchbooks|Dec 2025;Professional Ethics|Dec 2025;Excel Data Visualization and Dashboards|Nov 2025;Budgeting and Forecasting|Nov 2025;Monthly Cash Flow Modeling|Oct 2025;Comparable Valuation Fundamentals|Aug 2025;Auditing and Balancing a 3-Statement Model|Aug 2025;3-Statement Modeling|Jul 2025;Operational Modeling|Jun 2025;DCF Valuation Modeling|Jun 2025;Introduction to Business Valuation|Jun 2025;Introduction to 3-Statement Modeling|Jun 2025;Scenario & Sensitivity Analysis|Mar 2025;Financial Analysis Fundamentals|Mar 2025;Math for Finance Professionals|Mar 2025;Accounting Fundamentals|Feb 2025;Excel Fundamentals - Quick Start Guide|Feb 2025;Introduction to Cryptocurrency|Feb 2023;Excel Fundamentals - Formulas for Finance|Feb 2023;Reading Financial Statements|Jan 2023;Corporate Finance Fundamentals|Jan 2023`.split(';').map(s=>s.split('|'));
+  const cats=[['IB & M&A',/Merger|M&A|LBO|Buyout|Investment Banking|Origination|Diluted/],['FP&A',/FP&A|FPAP|Budget|Forecast|Economic Analysis/],['Modelling & valuation',/Valuation|DCF|3-Statement|Operational|Scenario|Normalizing|Cash Flow|FMVA/],['Data & Excel',/Data|Power Query|Power Pivot|Excel|Dashboard|Business Intelligence|Statistics/],['Investments',/Portfolio|Crypto/]];
+  const catOf=n=>{for(const c of cats)if(c[1].test(n))return c[0];return 'Foundations'};
+  const allCats=['All',...cats.map(c=>c[0]),'Foundations'];
+  let fcat='All';
+  const fbox=document.getElementById('filters'),q=document.getElementById('cq'),cl=document.getElementById('clist'),wc=document.getElementById('wcount');
+  const renderC=()=>{const s=q.value.trim().toLowerCase();const rows=creds.filter(([n])=>(fcat==='All'||catOf(n)===fcat)&&n.toLowerCase().includes(s));
+    cl.innerHTML=rows.map(([n,d])=>`<li><span>${n}</span><span>${d}</span></li>`).join('')||'<li>No courses match that search.</li>';
+    wc.textContent=`Showing ${rows.length} of ${creds.length} · Corporate Finance Institute®`;
+    fbox.innerHTML=allCats.map(c=>`<button type="button" class="fbtn${c===fcat?' on':''}" data-c="${c}">${c}</button>`).join('')};
+  fbox.addEventListener('click',e=>{const b=e.target.closest('.fbtn');if(!b)return;fcat=b.dataset.c;renderC()});
+  q.addEventListener('input',renderC);
+  renderC();
+
+  // Marquee + waveform
+  const sk=['Financial modelling','Valuation','Equity research','FP&A','Advanced Excel','Power Query','Leadership','Data analysis','Pitch decks','Talent acquisition'];
+  const mq=document.getElementById('mq');mq.innerHTML=(sk.map(s=>`<span>${s}</span>`).join('')).repeat(2);
+  document.getElementById('wv').innerHTML=Array.from({length:90},(_,i)=>`<span style="--h:${12+Math.abs(Math.sin(i*.37)*Math.cos(i*.11))*88}%;transition-delay:${i*8}ms"></span>`).join('');
+
+  // About: split words
+  const wEl=document.getElementById('words');
+  wEl.innerHTML=wEl.textContent.split(' ').map(w=>`<span class="wd">${w}</span>`).join(' ');
+  const wds=[...wEl.querySelectorAll('.wd')];
+
+  // Reveal on scroll
+  if(!('IntersectionObserver' in window)){document.body.classList.add('no-js');return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -50px 0px'});
+  document.querySelectorAll('.rv, h2, .music').forEach((el,i)=>{if(el.classList.contains('rv'))el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+
+  // Count-up
+  const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,to=+el.dataset.to;if(reduce)return;const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1800);el.textContent=Math.round(to*(1-Math.pow(1-k,4)));if(k<1)requestAnimationFrame(step)};el.textContent='0';requestAnimationFrame(step)}),{threshold:.6});
+  document.querySelectorAll('.count').forEach(el=>co.observe(el));
+
+  // Horizontal pinned projects
+  const hs=document.getElementById('work'),track=document.getElementById('track'),hcount=document.getElementById('hs-count'),pjs=[...track.children];
+  let hsOn=false,dist=0;
+  const setupHs=()=>{hsOn=!reduce&&innerWidth>=900;hs.classList.toggle('static',!hsOn);track.style.transform='';
+    if(hsOn){dist=Math.max(0,track.scrollWidth-innerWidth);hs.style.height=(innerHeight+dist)+'px'}else{hs.style.height=''}};
+  track.addEventListener('scroll',()=>{if(hsOn)return;const i=Math.round(track.scrollLeft/(pjs[0].offsetWidth+20));hcount.textContent=String(Math.min(pjs.length,i+1)).padStart(2,'0')+' / 06'},{passive:true});
+
+  // Scroll engine
+  const nav=document.getElementById('nav'),prog=document.getElementById('prog'),l1=document.querySelector('.l1'),l2=document.querySelector('.l2'),fill=document.getElementById('fill'),tl=document.getElementById('tl');
+  const links=[...document.querySelectorAll('.links a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  let lastY=0,ticking=false,mqx=0,lastT=performance.now(),vel=0;
+  const onScroll=()=>{
+    const y=scrollY,H=document.documentElement.scrollHeight-innerHeight,vh=innerHeight;
+    prog.style.transform=`scaleX(${H>0?y/H:0})`;
+    nav.classList.toggle('solid',y>40);
+    nav.classList.toggle('hide',y>lastY&&y>vh*.8&&!document.getElementById('links').classList.contains('open'));
+    vel=y-lastY;lastY=y;
+    if(!reduce){
+      if(y<vh*1.2){const k=y/vh;l1.style.transform=`translateX(${-k*18}vw)`;l2.style.transform=`translateX(${k*14}vw)`;l1.style.opacity=l2.style.opacity=Math.max(0,1-k*1.1)}
+      const r=wEl.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const lit=Math.floor(p*wds.length*1.15);wds.forEach((w,i)=>w.style.opacity=i<lit?1:.15);
+      const tr=tl.getBoundingClientRect();fill.style.transform=`scaleY(${Math.min(1,Math.max(0,(vh*.6-tr.top)/tr.height))})`;
+      if(hsOn){const hr=hs.getBoundingClientRect();const hp=Math.min(1,Math.max(0,-hr.top/dist||0));track.style.transform=`translateX(${-hp*dist}px)`;hcount.textContent=String(Math.min(6,Math.floor(hp*5.99)+1)).padStart(2,'0')+' / 06'}
+    }else{wds.forEach(w=>w.style.opacity=1)}
+    let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<vh*.4)cur=i});
+    links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+    ticking=false;
+  };
+  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  let rt=0;
+  const refresh=()=>{setupHs();onScroll()};
+  addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(refresh,150)});
+  addEventListener('load',refresh);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(refresh).catch(()=>{});
+  refresh();
+
+  // Marquee loop, sped up by scroll velocity
+  const loop=t=>{const dt=Math.min(50,t-lastT);lastT=t;if(!reduce){mqx-=dt*.04+vel*.6;vel*=.9;const half=mq.scrollWidth/2;if(half){mqx%=half;if(mqx>0)mqx-=half}mq.style.transform=`translateX(${mqx}px)`}requestAnimationFrame(loop)};
+  requestAnimationFrame(loop);
+
+  // Menu
+  const menu=document.getElementById('menu'),box=document.getElementById('links');
+  menu.addEventListener('click',()=>{const o=box.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu';document.body.style.overflow=o?'hidden':''});
+  links.forEach(a=>a.addEventListener('click',()=>{box.classList.remove('open');menu.setAttribute('aria-expanded',false);menu.textContent='Menu';document.body.style.overflow=''}));
+
+  // Copy email
+  const btn=document.getElementById('copy-mail');
+  btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('fardinahmed.kazi@gmail.com');btn.textContent='Copied'}catch(e){btn.textContent='Select the address above to copy'}setTimeout(()=>btn.textContent='Copy email',1800)});
+})();
+</script>
+</body>
+</html>
